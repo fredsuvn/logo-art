@@ -19,104 +19,104 @@ toc::[]
 === Suvn Theme
 
 .suvn
-image:src/suvn/1-hive/suvn-1.svg[,64]
-image:src/suvn/1-hive/suvn-2.svg[,64]
-image:src/suvn/1-hive/suvn-3.svg[,64]
+image:logos/suvn/1-hive/suvn-1.svg[,64]
+image:logos/suvn/1-hive/suvn-2.svg[,64]
+image:logos/suvn/1-hive/suvn-3.svg[,64]
 
 === SrcLab Theme
 
 .srclab
-image:src/srclab/srclab/1/srclab-2.svg[,64]
-image:src/srclab/srclab/2/srclab.svg[,64]
-image:src/srclab/srclab/3/srclab-2.svg[,64]
-image:src/srclab/srclab/4/srclab-4.svg[,64]
-image:src/srclab/srclab/5-hive/srclab-1.svg[,64]
-image:src/srclab/srclab/5-hive/srclab-2.svg[,64]
-image:src/srclab/srclab/5-hive/srclab-3.svg[,64]
+image:logos/srclab/srclab/1/srclab-2.svg[,64]
+image:logos/srclab/srclab/2/srclab.svg[,64]
+image:logos/srclab/srclab/3/srclab-2.svg[,64]
+image:logos/srclab/srclab/4/srclab-4.svg[,64]
+image:logos/srclab/srclab/5-hive/srclab-1.svg[,64]
+image:logos/srclab/srclab/5-hive/srclab-2.svg[,64]
+image:logos/srclab/srclab/5-hive/srclab-3.svg[,64]
 
 .srclab-dependencies
-image:src/srclab/srclab/5-hive/srclab-dependencies-1.svg[,64]
-image:src/srclab/srclab/5-hive/srclab-dependencies-2.svg[,64]
-image:src/srclab/srclab/5-hive/srclab-dependencies-3.svg[,64]
+image:logos/srclab/srclab/5-hive/srclab-dependencies-1.svg[,64]
+image:logos/srclab/srclab/5-hive/srclab-dependencies-2.svg[,64]
+image:logos/srclab/srclab/5-hive/srclab-dependencies-3.svg[,64]
 
 ==== Boat Theme
 
 .boat
-image:src/srclab/boat/1/boat.svg[,64]
-image:src/srclab/boat/2/boat.svg[,64]
-image:src/srclab/boat/3/boat.svg[,64]
-image:src/srclab/boat/4-hive/boat.svg[,64]
-image:src/srclab/boat/5-boat/boat-1.svg[,64]
-image:src/srclab/boat/5-boat/boat-2.svg[,64]
+image:logos/srclab/boat/1/boat.svg[,64]
+image:logos/srclab/boat/2/boat.svg[,64]
+image:logos/srclab/boat/3/boat.svg[,64]
+image:logos/srclab/boat/4-hive/boat.svg[,64]
+image:logos/srclab/boat/5-boat/boat-1.svg[,64]
+image:logos/srclab/boat/5-boat/boat-2.svg[,64]
 
 .boat-spring-boot
-image:src/srclab/boat/1/boat-spring-boot.svg[,64]
-image:src/srclab/boat/2/boat-spring-boot.svg[,64]
-image:src/srclab/boat/3/boat-spring-boot.svg[,64]
-image:src/srclab/boat/4-hive/boat-spring-boot.svg[,64]
-image:src/srclab/boat/5-boat/boat-spring-boot.svg[,64]
+image:logos/srclab/boat/1/boat-spring-boot.svg[,64]
+image:logos/srclab/boat/2/boat-spring-boot.svg[,64]
+image:logos/srclab/boat/3/boat-spring-boot.svg[,64]
+image:logos/srclab/boat/4-hive/boat-spring-boot.svg[,64]
+image:logos/srclab/boat/5-boat/boat-spring-boot.svg[,64]
 
 .grpc-spring-boot
-image:src/srclab/boat/3/grpc-spring-boot.svg[,64]
-image:src/srclab/boat/4-hive/grpc-spring-boot.svg[,64]
-image:src/srclab/boat/5-boat/grpc-spring-boot.svg[,64]
+image:logos/srclab/boat/3/grpc-spring-boot.svg[,64]
+image:logos/srclab/boat/4-hive/grpc-spring-boot.svg[,64]
+image:logos/srclab/boat/5-boat/grpc-spring-boot.svg[,64]
 
 ==== Home Theme
 
 .home-light
-image:src/srclab/home/1-hive/firefly.svg[,64]
-image:src/srclab/home/2-home/home-light-1.svg[,64]
-image:src/srclab/home/2-home/home-light-2.svg[,64]
+image:logos/srclab/home/1-hive/firefly.svg[,64]
+image:logos/srclab/home/2-home/home-light-1.svg[,64]
+image:logos/srclab/home/2-home/home-light-2.svg[,64]
 
 .home-port
-image:src/srclab/home/1-hive/homeport.svg[,64]
-image:src/srclab/home/2-home/home-port-1.svg[,64]
-image:src/srclab/home/2-home/home-port-2.svg[,64]
+image:logos/srclab/home/1-hive/homeport.svg[,64]
+image:logos/srclab/home/2-home/home-port-1.svg[,64]
+image:logos/srclab/home/2-home/home-port-2.svg[,64]
 
 .home-ship
-image:src/srclab/home/2-home/home-ship-1.svg[,64]
-image:src/srclab/home/2-home/home-ship-2.svg[,64]
+image:logos/srclab/home/2-home/home-ship-1.svg[,64]
+image:logos/srclab/home/2-home/home-ship-2.svg[,64]
 
 === Xhome Theme
 
 .xhome
-image:src/xhome/xhome/1/xteam-home.svg[,64]
-image:src/xhome/xhome/1/xtea-home.svg[,64]
-image:src/xhome/xhome/2/xhome.svg[,64]
+image:logos/xhome/xhome/1/xteam-home.svg[,64]
+image:logos/xhome/xhome/1/xtea-home.svg[,64]
+image:logos/xhome/xhome/2/xhome.svg[,64]
 
 .xhome-dependencies
-image:src/xhome/xhome/2/xhome-dependencies.svg[,64]
+image:logos/xhome/xhome/2/xhome-dependencies.svg[,64]
 
 ==== Xtea Theme
 
 .xtea
-image:src/xhome/xtea/1/xtea.svg[,64]
-image:src/xhome/xtea/2/xtea.svg[,64]
-image:src/xhome/xtea/3/xtea.svg[,64]
-image:src/xhome/xtea/4/xtea.svg[,64]
-image:src/xhome/xtea/5/xtea.svg[,64]
+image:logos/xhome/xtea/1/xtea.svg[,64]
+image:logos/xhome/xtea/2/xtea.svg[,64]
+image:logos/xhome/xtea/3/xtea.svg[,64]
+image:logos/xhome/xtea/4/xtea.svg[,64]
+image:logos/xhome/xtea/5/xtea.svg[,64]
 
 .xtea-spring-boot
-image:src/xhome/xtea/1/xtea-spring-boot.svg[,64]
-image:src/xhome/xtea/2/xtea-spring-boot.svg[,64]
-image:src/xhome/xtea/3/xtea-spring-boot.svg[,64]
-image:src/xhome/xtea/4/xtea-spring-boot.svg[,64]
-image:src/xhome/xtea/5/xtea-spring-boot.svg[,64]
+image:logos/xhome/xtea/1/xtea-spring-boot.svg[,64]
+image:logos/xhome/xtea/2/xtea-spring-boot.svg[,64]
+image:logos/xhome/xtea/3/xtea-spring-boot.svg[,64]
+image:logos/xhome/xtea/4/xtea-spring-boot.svg[,64]
+image:logos/xhome/xtea/5/xtea-spring-boot.svg[,64]
 
 .grpc-spring-boot
-image:src/xhome/xtea/4/grpc-spring-boot.svg[,64]
-image:src/xhome/xtea/5/grpc-spring-boot.svg[,64]
+image:logos/xhome/xtea/4/grpc-spring-boot.svg[,64]
+image:logos/xhome/xtea/5/grpc-spring-boot.svg[,64]
 
 === Some Others
 
 .sonluo
-image:src/sonluo/1-hive/sonluo.svg[,64]
+image:logos/sonluo/1-hive/sonluo.svg[,64]
 
 .tousie
-image:src/tousie/1-hive/tousie.svg[,64]
+image:logos/tousie/1-hive/tousie.svg[,64]
 
 .ufotv
-image:src/ufotv/1-hive/ufotv.svg[,64]
+image:logos/ufotv/1-hive/ufotv.svg[,64]
 
 === More Genius Logo Arts link:src[Here]!
 
